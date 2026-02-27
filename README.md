@@ -1,5 +1,5 @@
 ## Producer-Consumer Synchronization with Shared Memory and Semaphores
-**Authoer:** Zachary Gmyr
+**Author:** Zachary Gmyr<br>
 **Date:** 02-26-2026
 
 ---
